@@ -1,0 +1,4 @@
+Flask>=3.0
+# Only needed if you use MySQL:
+# PyMySQL>=1.1
+# cryptography>=42

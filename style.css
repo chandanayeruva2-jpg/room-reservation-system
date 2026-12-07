@@ -1,0 +1,8 @@
+body { background: #f6f8fb; }
+.nav-links a { color: #fff; text-decoration: none; }
+.nav-links a:hover { text-decoration: underline; }
+.login { max-width: 380px; }
+.status { font-weight: 600; }
+.status-Approved { color: #146c43; }
+.status-Pending { color: #946200; }
+.status-Rejected, .status-Cancelled, .status-Expired { color: #b02a37; }
